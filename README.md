@@ -1,18 +1,128 @@
-# React + Vite
+# 📝 Notes App (React + Tailwind CSS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive Notes Application built using **React.js** and **Tailwind CSS** that allows users to create and delete notes with a clean sticky-note style user interface.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Features
 
-## React Compiler
+✅ Add notes with title and description
+✅ Delete notes instantly
+✅ Sticky note style UI design
+✅ Fully responsive (Mobile + Tablet + Desktop)
+✅ Fast and lightweight frontend application
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## 🛠 Tech Stack
 
-## Expanding the ESLint configuration
+**Frontend:**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js (Functional Components)
+* React Hooks (useState)
+* Tailwind CSS
+* JavaScript (ES6)
+
+**Tools:**
+
+* VS Code
+* Git & GitHub
+
+---
+
+## 📂 Project Structure
+
+```
+NOTES-APP/
+│
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   └── index.css
+│
+├── public/
+├── package.json
+└── README.md
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone Repository
+
+```
+git clone https://github.com/tirthchaudhary/NOTES-APP.git
+```
+
+---
+
+### 2️⃣ Navigate to Project Folder
+
+```
+cd NOTES-APP
+```
+
+---
+
+### 3️⃣ Install Dependencies
+
+```
+npm install
+```
+
+---
+
+### 4️⃣ Run Development Server
+
+```
+npm run dev
+```
+
+---
+
+## 🧠 Learning Outcomes
+
+Through this project, I learned:
+
+* React state management using Hooks
+* Event handling in React
+* Dynamic rendering using map()
+* Array manipulation (push, splice, filter)
+* Responsive UI design using Tailwind CSS
+* Component based frontend architecture
+
+---
+
+## 🎯 Future Improvements
+
+* ✏️ Edit Notes Feature
+* 💾 Local Storage Support
+* 🎨 Multiple Sticky Note Colors
+* 🔍 Search Notes Functionality
+* 🌙 Dark Mode Support
+* ☁️ Backend Integration (Node.js + Database)
+
+---
+
+## 🤝 Contribution
+
+Contributions, issues, and feature requests are welcome.
+
+---
+
+## 📧 Contact
+
+**Developer:** Tirth Chaudhary
+If you like this project, consider giving it a ⭐ on GitHub.
+
+---
+
+## ⭐ Show Your Support
+
+If you found this project helpful, please give it a ⭐ to support the project.
+
+---
+
+### 🚀 Happy Cod
