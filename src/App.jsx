@@ -5,14 +5,29 @@ function App() {
   const [title, setTitle] = useState('')
   const [details,setDetails]=useState('');
   const [task,setTask]=useState([]);
+  const [editIndex , setEditIndex]=useState(null);
 
   const submitHandler=(e)=>{
      e.preventDefault();
      const copyTask=[...task];
+
+     if(editIndex!=null){
+      copyTask[editIndex]={title,details};
+      setTask(copyTask);
+      setEditIndex(null);
+     }else{
      copyTask.push({title,details})
      setTask(copyTask) 
+     }
+  
      setDetails('')
      setTitle('');
+  }
+
+  const editNote=(idx)=>{
+     setTitle(task[idx].title);
+     setDetails(task[idx].details);
+     setEditIndex(idx)     
   }
 
   const deleteNote=(idx)=>{
@@ -27,7 +42,7 @@ function App() {
         <form onSubmit={(e)=>{
           submitHandler(e);
         }} className='flex gap-4 lg:w-1/2 p-10 flex-col items-start'>
-         <h1 className='text-4xl mb-2 font-bold'>Add Notes</h1>
+         <h1 className='text-4xl mb-2 font-bold'>{editIndex !=null?'Edit Index':'Add Notes'}</h1>
          <input 
          type="text" 
          placeholder='Enter Notes Heading' 
@@ -48,7 +63,7 @@ function App() {
           ></textarea>
          <button
          className='bg-white active:scale-95 font-medium w-full outline-none  text-black px-5 py-2 rounded'
-         >Add Note</button>
+         >{editIndex !== null ? 'Update Note' : 'Add Note'}</button>
         </form>
         <div className='lg:w-1/2 lg:border-l-2  p-10'>
           <h1 className='text-4xl font-bold'>Recent Notes</h1>
@@ -59,6 +74,8 @@ function App() {
                     <h3 className='leading-tight text-lg font-bold'>{elem.title}</h3>
                     <p className='mt-2 leading-tight text-xs font-semibold text-gray-600'>{elem.details}</p>
                   </div>
+                  <button onClick={()=>{
+                    editNote(idx)}} className='w-full cursor-pointer active:scale-95 bg-red-500 py-1 text-xs rounded font-bold text-white'>Edit Note</button>                  
                   <button onClick={()=>{
                     deleteNote(idx)}} className='w-full cursor-pointer active:scale-95 bg-red-500 py-1 text-xs rounded font-bold text-white'>Delete Note</button>
                 </div>
